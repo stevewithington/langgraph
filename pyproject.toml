@@ -28,7 +28,7 @@ mkdocs-material = {extras = ["imaging"], version = "^9.5.27"}
 markdown-include = "^0.8.1"
 markdown-callouts = "^0.4.0"
 mkdocs-exclude = "^1.0.2"
-vcrpy = "^6.0.1"
+vcrpy = ">=6.0.1,<9.0.0"
 click = "^8.1.7"
 ruff = "^0.6.8"
 jupyter = "^1.1.1"
